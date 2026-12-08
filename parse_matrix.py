@@ -5,8 +5,9 @@ import os
 
 def main():
     try:
-        data_path = '/Users/juanjuanhuang/Desktop/Python/Dr-XAS-Website/EXAFS_plotting/EXAFS_plot_data_txt/wavelet_2D_matrix.txt'
-        out_path = '/Users/juanjuanhuang/Desktop/Python/Dr-XAS-Website/magma-particles-demo/wavelet_data.json'
+        root = os.path.dirname(os.path.abspath(__file__))
+        data_path = os.path.join(root, 'EXAFS_plotting', 'EXAFS_plot_data_txt', 'wavelet_2D_matrix.txt')
+        out_path = os.path.join(root, 'wavelet_data.json')
         
         # Load text data, skipping the first row which has a hash string comment
         with open(data_path, 'r') as f:
