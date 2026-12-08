@@ -21,22 +21,22 @@ It utilizes modern web design principles including:
 
 ## Project Structure
 
-- `magma-particles-demo/` - Contains the main demonstration landing page.
-  - `index.html` - The core HTML structure of the page.
-  - `style.css` - Custom styles, layout designs, and mobile responsiveness logic.
-  - `script.js` - Interactive canvas logic (particle wave animations) and typing effects.
-  - `drxas_logo.png` & `drxas_logo_small.png` - Project branding assets.
-  - `assets/` - Directory for demo videos and extra resources.
+The landing page lives at the repository root, which GitHub Pages serves as the site root.
+
+- `index.html` - The core HTML structure of the page.
+- `style.css` - Custom styles, layout designs, and mobile responsiveness logic.
+- `script.js` - Interactive canvas logic (particle wave animations) and typing effects.
+- `drxas_logo.png` & `drxas_logo_small.png` - Project branding assets.
+- `assets/` - Directory for demo videos and extra resources.
+- `webapp_scrolling/` - The embedded ecosystem strip of web-app demo videos.
+- `go/` - The permanent QR redirect (see below).
 
 ## Local Development
 
 Since this is a static website (HTML, CSS, JS), you can serve it locally using Python's built-in HTTP server:
 
 ```bash
-# Navigate to the project demo directory
-cd magma-particles-demo/
-
-# Start a local web server (Python 3)
+# From the repository root, start a local web server (Python 3)
 python3 -m http.server 8080
 ```
 
