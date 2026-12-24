@@ -540,7 +540,7 @@ window.addEventListener('resize', () => {
 // --- Elegant Typewriter Effect ---
 const typewriterTextElement = document.getElementById('typewriter-text');
 // \u2060 (word joiner) keeps "X-ray" from breaking across lines at the hyphen.
-const fullText = "Toward an agentic ecosystem<br>for intelligent X\u2060-\u2060ray absorption spectroscopy.";
+const fullText = "Building the agentic ecosystem<br>for intelligent X\u2060-\u2060ray absorption spectroscopy.";
 
 // Parse text to handle HTML tags like <br> natively
 const typeArray = [];
